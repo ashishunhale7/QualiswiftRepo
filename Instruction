@@ -1,0 +1,50 @@
+
+# AI QA Automation Project Instructions
+
+## Project Overview
+This is an automated web application testing
+framework using Playwright and TypeScript.
+
+## Technology
+- Playwright Test
+- TypeScript
+- Node.js
+- Page Object Model
+- Custom Fixtures
+- JSON test data
+
+## Automation Rules
+
+1. Always use TypeScript.
+2. Follow Page Object Model architecture.
+3. Store page classes inside the pages folder.
+4. Store test cases inside the tests folder.
+5. Store test data inside the test-data folder.
+6. Reuse existing custom fixtures.
+7. Use Playwright recommended locators.
+8. Use meaningful assertions.
+9. Avoid hardcoded waits.
+10. Use async and await correctly.
+11. Follow existing project naming conventions.
+12. Avoid duplicate test cases.
+13. Include positive and negative scenarios.
+14. Capture screenshots for failed tests.
+15. Do not modify application code.
+
+## Execution Rules
+
+1. Run relevant Playwright tests after changes.
+2. Analyse test failures before changing scripts.
+3. Never change expected results just to pass tests.
+4. Do not skip failed tests without explanation.
+5. Provide an execution summary.
+6. Report files created and modified.
+
+## Safety Rules
+
+1. Do not use real customer data.
+2. Do not expose passwords or secrets.
+3. Do not execute destructive operations.
+4. Ask before running risky commands.
+5. Do not access production applications
+   without explicit authorization.
